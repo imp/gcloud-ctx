@@ -1,4 +1,4 @@
-use anyhow::{bail, Context, Result};
+use anyhow::{Context, Result, bail};
 use colored::Colorize;
 use dialoguer::{Confirm, Input};
 use gcloud_ctx::{ConfigurationStore, ConflictAction, PropertiesBuilder};
@@ -15,11 +15,7 @@ pub enum PostCreation {
 
 impl From<bool> for PostCreation {
     fn from(value: bool) -> Self {
-        if value {
-            Self::Activate
-        } else {
-            Self::Noop
-        }
+        if value { Self::Activate } else { Self::Noop }
     }
 }
 

@@ -1,5 +1,5 @@
-use assert_cmd::{cargo::cargo_bin_cmd, Command};
-use assert_fs::{prelude::*, TempDir};
+use assert_cmd::{Command, cargo::cargo_bin_cmd};
+use assert_fs::{TempDir, prelude::*};
 
 const CLOUDSDK_CONFIG: &str = "CLOUDSDK_CONFIG";
 

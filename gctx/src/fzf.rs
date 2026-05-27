@@ -1,7 +1,7 @@
-use anyhow::{bail, Result};
+use anyhow::{Result, bail};
+use dialoguer::Select;
 use dialoguer::console::Term;
 use dialoguer::theme::ColorfulTheme;
-use dialoguer::Select;
 use gcloud_ctx::ConfigurationStore;
 
 /// Find a configuration to activate using by giving the user an interactive prompt

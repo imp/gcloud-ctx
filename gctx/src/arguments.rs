@@ -1,4 +1,4 @@
-use clap::{crate_version, Parser};
+use clap::{Parser, crate_version};
 
 /// gcloud configuration manager
 #[derive(Parser, Debug)]

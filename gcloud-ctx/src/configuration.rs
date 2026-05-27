@@ -1,4 +1,4 @@
-use crate::{properties::Properties, Error, Result};
+use crate::{Error, Result, properties::Properties};
 use fs::File;
 use regex::Regex;
 use std::{cmp::Ordering, collections::HashMap, fs, io::BufReader, path::PathBuf, sync::LazyLock};
@@ -64,11 +64,7 @@ pub enum ConflictAction {
 
 impl From<bool> for ConflictAction {
     fn from(value: bool) -> Self {
-        if value {
-            Self::Overwrite
-        } else {
-            Self::Abort
-        }
+        if value { Self::Overwrite } else { Self::Abort }
     }
 }
 
