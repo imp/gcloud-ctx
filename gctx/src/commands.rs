@@ -195,10 +195,11 @@ pub fn rename(old_name: &str, new_name: &str, conflict: ConflictAction) -> Resul
         new_name.blue()
     );
 
-    if let Some(configuration) = store.find_by_name(new_name) {
-        if store.is_active(configuration) {
-            println!("Configuration '{}' is now active", new_name.blue());
-        }
+    if store
+        .find_by_name(new_name)
+        .is_some_and(|configuration| store.is_active(configuration))
+    {
+        println!("Configuration '{}' is now active", new_name.blue());
     }
 
     Ok(())
