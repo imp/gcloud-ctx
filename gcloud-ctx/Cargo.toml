@@ -2,7 +2,6 @@
 name = "gcloud-ctx"
 version = "0.4.0"
 authors = ["Adam Rodger <crates@adamrodger.com>"]
-edition = "2021"
 description = "A gcloud configuration management library"
 readme = "README.md"
 homepage = "https://github.com/adamrodger/gcloud-ctx"
@@ -10,8 +9,7 @@ repository = "https://github.com/adamrodger/gcloud-ctx"
 license = "MIT"
 keywords = ["gcloud", "gctx", "gcloud-ctx", "google", "gcp"]
 categories = ["config"]
-
-# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+edition.workspace = true
 
 [dependencies]
 dirs = "6"
