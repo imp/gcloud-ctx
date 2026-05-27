@@ -16,7 +16,7 @@
 //! # let configs = tmp.path().join("configurations");
 //! # std::fs::create_dir(&configs).unwrap();
 //! # File::create(configs.join("config_foo")).unwrap();
-//! # std::env::set_var("CLOUDSDK_CONFIG", tmp.path());
+//! # unsafe { std::env::set_var("CLOUDSDK_CONFIG", tmp.path()) };
 //! use gcloud_ctx::{ConfigurationStore, ConflictAction};
 //!
 //! let mut store = ConfigurationStore::with_default_location()?;
